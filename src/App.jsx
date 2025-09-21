@@ -71,6 +71,11 @@ function App() {
             </div>
           </div>
         )}
+        <footer className="mt-auto w-full py-4">
+          <p className="text-center text-sm text-gray-300">
+            Made by <span className="font-semibold">❤️ Badal Ramteke 🚩</span>
+          </p>
+        </footer>
       </div>
     </>
   );
